@@ -19,6 +19,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - name: Archive the previous month before refreshing
+        run: python archive_month.py
       - run: python scraper.py
       - name: Commit catalog if changed
         run: |
