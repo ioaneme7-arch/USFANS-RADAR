@@ -194,7 +194,7 @@ def main():
     products = list(merged.values())
     # Fill missing images from original product/listing pages in a bounded way.
     missing = [p for p in products if not p.get("image")]
-    for product in missing[:60]:
+    for product in missing[:15]:
         product["image"] = fetch_image(product["url"])
         time.sleep(0.25)
 
