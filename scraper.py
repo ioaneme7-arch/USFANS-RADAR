@@ -114,6 +114,10 @@ def main():
                       if sales_match else previous.get("sales")),
             "rating": (float(rating_match.group(1))
                        if rating_match else previous.get("rating")),
+            "monthly_sales": (int(monthly_sales_match.group(1).replace(",", ""))
+                              if monthly_sales_match else previous.get("monthly_sales")),
+            "monthly_rating": (float(monthly_rating_match.group(1))
+                               if monthly_rating_match else previous.get("monthly_rating")),
         }
 
     # Fetch detail-page images only for products that do not yet have one.
