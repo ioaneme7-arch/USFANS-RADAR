@@ -1,28 +1,71 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080808"><title>USFANS RADAR</title><style>
 :root{color-scheme:dark;--red:#ef3340;--bg:#080808;--panel:#121212;--line:#282828;--muted:#999}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f5f5;font:15px Inter,system-ui,sans-serif}header{padding:22px max(5vw,20px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}header b{font-size:22px;letter-spacing:2px}header b span{color:var(--red)}header small{color:var(--muted)}main{max-width:1250px;margin:auto;padding:35px 22px}.hero{padding:28px 0 32px}.eyebrow{color:var(--red);font-size:11px;font-weight:800;letter-spacing:3px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:1;margin:13px 0}.hero p{color:var(--muted);max-width:620px}.stats{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}.stat{background:var(--panel);border:1px solid var(--line);padding:16px 22px;border-radius:12px;min-width:145px}.stat strong{display:block;font-size:27px}.stat small{color:var(--muted)}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0}.toolbar input,.toolbar select{background:#151515;color:white;border:1px solid #333;border-radius:8px;padding:12px;font:inherit}.toolbar input{flex:1;min-width:200px}.toolbar button,.chip{background:#191919;border:1px solid #333;color:#ddd;padding:10px 14px;border-radius:8px;cursor:pointer}.toolbar button.active,.toolbar button:hover{border-color:var(--red);color:white}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:15px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}.photo{height:190px;background:linear-gradient(145deg,#222,#101010);display:grid;place-items:center;color:#555;font-size:13px;position:relative}.photo img{width:100%;height:100%;object-fit:cover}.tag{position:absolute;top:10px;left:10px;background:var(--red);padding:5px 8px;border-radius:4px;font-size:10px;font-weight:800}.info{padding:14px}.cat{color:var(--red);font-size:10px;text-transform:uppercase;letter-spacing:1px}.info h3{font-size:15px;min-height:38px}.price{font-size:19px;font-weight:800}.muted{color:var(--muted);font-size:12px}.info a{display:inline-block;margin-top:12px;color:#ff6b74;text-decoration:none}.empty{color:var(--muted);padding:30px 0}.monthly{margin:34px 0;padding:20px;background:#101010;border:1px solid var(--line);border-radius:14px}.monthly-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.monthly h2{margin:4px 0 16px}.monthly select{background:#151515;color:white;border:1px solid #444;border-radius:8px;padding:10px;font:inherit}.month-block{margin-top:22px}.month-block h3{font-size:15px}.month-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}.month-card{display:flex;gap:10px;align-items:center;background:#171717;border:1px solid #292929;border-radius:9px;padding:9px;min-width:0}.month-card img{width:62px;height:62px;object-fit:cover;border-radius:6px;background:#222}.month-card b{font-size:12px;display:block}.month-card small{color:var(--muted);font-size:11px}.month-empty{padding:12px;color:var(--muted);font-size:13px;background:#151515;border-radius:8px}@media(max-width:550px){.monthly{padding:14px}.month-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.month-card{display:block}.month-card img{width:100%;height:100px;margin-bottom:6px}}footer{border-top:1px solid var(--line);margin-top:45px;padding:22px 0;color:var(--muted);font-size:12px}@media(max-width:550px){main{padding:20px 14px}.stats{gap:7px}.stat{min-width:calc(50% - 5px);padding:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.photo{height:135px}.info{padding:10px}.info h3{font-size:13px}}
-</style></head><body><header><b>USFANS <span>RADAR</span></b><small id="updated">CATÁLOGO INICIAL</small></header><main><section class="hero"><div class="eyebrow">PRODUCT DISCOVERY · INDEPENDENT CATALOG</div><h1>Encuentra tu próximo<br><span style="color:var(--red)">hallazgo.</span></h1><p>Explora productos destacados de USFans Fashion, filtra por categoría y consulta cada publicación original.</p></section><section class="stats"><div class="stat"><strong id="total">—</strong><small>PRODUCTOS</small></div><div class="stat"><strong id="cats">—</strong><small>CATEGORÍAS</small></div><div class="stat"><strong id="best">—</strong><small>DESTACADOS</small></div></section><section class="monthly">
+</style></head><body><header><b>USFANS <span>RADAR</span></b><small id="updated">CATÁLOGO INICIAL</small></header><main><section class="hero"><div class="eyebrow">PRODUCT DISCOVERY · INDEPENDENT CATALOG</div><h1>Encuentra tu próximo<br><span style="color:var(--red)">hallazgo.</span></h1><p>Agregador de catálogos y hojas públicas de productos relacionados con USFans. Compara imágenes, precios y enlaces originales de varias fuentes.</p></section><section class="stats"><div class="stat"><strong id="total">—</strong><small>PRODUCTOS</small></div><div class="stat"><strong id="cats">—</strong><small>CATEGORÍAS</small></div><div class="stat"><strong id="best">—</strong><small>DESTACADOS</small></div></section><section class="monthly">
 <div class="monthly-head"><div><div class="eyebrow">HISTÓRICO MENSUAL</div><h2>Lo mejor de cada mes</h2></div><select id="monthSelect" aria-label="Seleccionar mes"><option value="">Cargando meses…</option></select></div>
 <p class="muted">Archivo mensual del catálogo. Los rankings solo se muestran si USFans publica métricas específicas de ese mes.</p>
 <div class="month-block"><h3>Más vendidos del mes</h3><div id="monthBest" class="month-grid"><div class="month-empty">Cargando…</div></div></div>
 <div class="month-block"><h3>Mejor valorados del mes</h3><div id="monthRated" class="month-grid"><div class="month-empty">Cargando…</div></div></div>
 <div class="month-block"><h3>Productos del catálogo ese mes</h3><div id="monthProducts" class="month-grid"></div></div>
 </section><div class="toolbar"><input id="search" placeholder="Buscar productos o marcas…"><select id="category"><option value="">Todas las categorías</option></select><select id="sort"><option value="featured">Destacados</option><option value="low">Precio: menor a mayor</option><option value="high">Precio: mayor a menor</option><option value="name">Nombre</option></select><button id="refresh">Actualizar</button></div><div id="grid" class="grid"><p class="empty">Cargando catálogo…</p></div><footer>Los precios son referencias en USD. Ventas y valoraciones solo se muestran si la fuente las publica. USFANS RADAR es un proyecto independiente y no está afiliado a USFans.</footer></main><script>
-let all=[];const $=s=>document.querySelector(s);async function load(){try{const r=await fetch('data/products.json?v='+Date.now());if(!r.ok)throw Error();const d=await r.json();all=d.products||[];$('#updated').textContent=d.updated_at?'ACTUALIZADO '+new Date(d.updated_at).toLocaleString('es-ES'):'DATOS INICIALES';$('#total').textContent=all.length;$('#cats').textContent=new Set(all.map(p=>p.category)).size;$('#best').textContent=all.filter(p=>p.is_bestseller).length;const cs=[...new Set(all.map(p=>p.category))].sort();$('#category').innerHTML='<option value="">Todas las categorías</option>'+cs.map(c=>'<option>'+c+'</option>').join('');render()}catch(e){$('#grid').innerHTML='<p class="empty">No se pudo cargar el catálogo. Comprueba la conexión e inténtalo de nuevo.</p>'}}function render(){let a=all.filter(p=>(p.name+' '+p.category).toLowerCase().includes($('#search').value.toLowerCase())&&(!$('#category').value||p.category===$('#category').value));const s=$('#sort').value;if(s==='low')a.sort((x,y)=>(x.price??1e9)-(y.price??1e9));if(s==='high')a.sort((x,y)=>(y.price??-1)-(x.price??-1));if(s==='name')a.sort((x,y)=>x.name.localeCompare(y.name));$('#grid').innerHTML=a.length?a.map(p=>'<article class="card"><div class="photo">'+(p.image?'<img loading="lazy" src="'+p.image+'" alt="">':'USFANS FIND')+(p.is_bestseller?'<span class="tag">DESTACADO</span>':'')+'</div><div class="info"><div class="cat">'+p.category+'</div><h3>'+p.name+'</h3><div class="price">'+(p.price==null?'Precio no disponible':'$'+Number(p.price).toFixed(2))+'</div><div class="muted">'+(p.rating==null?'Sin valoración pública':'★ '+p.rating)+' · '+(p.sales==null?'Ventas no publicadas':p.sales+' ventas')+'</div><a href="'+p.url+'" target="_blank" rel="noopener">Ver producto original ↗</a></div></article>').join(''):'<p class="empty">No hay resultados para esos filtros.</p>'}async function loadMonthly(){
+let all=[];
+const $=s=>document.querySelector(s);
+async function load(){
+ try{
+  const r=await fetch('data/products.json?v='+Date.now());
+  if(!r.ok)throw Error('catalog');
+  const d=await r.json();
+  all=d.products||[];
+  const sourceCount=(d.sources||[]).filter(s=>s.status==='ok').length;
+  $('#updated').textContent=(d.updated_at?'ACTUALIZADO '+new Date(d.updated_at).toLocaleString('es-ES'):'CATÁLOGO')+' · '+sourceCount+' FUENTES';
+  $('#total').textContent=all.length;
+  $('#cats').textContent=new Set(all.map(p=>p.category)).size;
+  $('#best').textContent=all.filter(p=>p.is_bestseller).length;
+  const cs=[...new Set(all.map(p=>p.category))].sort();
+  $('#category').innerHTML='<option value="">Todas las categorías</option>'+cs.map(c=>'<option>'+c+'</option>').join('');
+  render();
+ }catch(e){$('#grid').innerHTML='<p class="empty">No se pudo cargar el catálogo.</p>'}
+}
+function render(){
+ let a=all.filter(p=>(p.name+' '+p.category+' '+(p.source||'')).toLowerCase().includes($('#search').value.toLowerCase())&&(!$('#category').value||p.category===$('#category').value));
+ const s=$('#sort').value;
+ if(s==='low')a.sort((x,y)=>(x.price??1e9)-(y.price??1e9));
+ if(s==='high')a.sort((x,y)=>(y.price??-1)-(x.price??-1));
+ if(s==='name')a.sort((x,y)=>x.name.localeCompare(y.name));
+ $('#grid').innerHTML=a.length?a.map(p=>'<article class="card"><div class="photo">'+(p.image?'<img loading="lazy" src="'+p.image+'" alt="">':'USFANS FIND')+(p.is_bestseller?'<span class="tag">DESTACADO</span>':'')+'</div><div class="info"><div class="cat">'+p.category+'</div><h3>'+p.name+'</h3><div class="price">'+(p.price==null?'Precio no disponible':'$'+Number(p.price).toFixed(2))+'</div><div class="muted">'+(p.rating==null?'Sin valoración pública':'★ '+p.rating)+' · '+(p.sales==null?'Ventas no publicadas':p.sales+' ventas')+'</div><div class="muted" style="margin-top:7px">Fuente: '+(p.sources||[p.source||'Catálogo']).join(' · ')+'</div><a href="'+p.url+'" target="_blank" rel="noopener">Ver producto original ↗</a></div></article>').join(''):'<p class="empty">No hay resultados para esos filtros.</p>';
+}
+async function loadMonthly(){
  const sel=$('#monthSelect');
- try {
+ try{
   const ir=await fetch('data/monthly/index.json?v='+Date.now());
-  if(!ir.ok) throw Error('No hay histórico');
-  const ix=await ir.json(), months=ix.months||[];
-  if(!months.length) throw Error('No hay meses archivados');
+  if(!ir.ok)throw Error();
+  const ix=await ir.json(),months=ix.months||[];
+  if(!months.length)throw Error();
   sel.innerHTML=months.map(m=>'<option value="'+m+'">'+new Date(m+'-02T00:00:00').toLocaleDateString('es-ES',{month:'long',year:'numeric'})+'</option>').join('');
   async function showMonth(){
-   const m=sel.value, r=await fetch('data/monthly/'+m+'.json?v='+Date.now());
-   if(!r.ok) throw Error('No se pudo cargar el mes');
+   const m=sel.value,r=await fetch('data/monthly/'+m+'.json?v='+Date.now());
+   if(!r.ok)throw Error();
    const d=await r.json();
    function cards(list,metric){
-    if(!list||!list.length) return '<div class="month-empty">USFans no publica datos mensuales verificables para este ranking.</div>';
-    return list.map(p=>'<article class="month-card">'+(p.image?'<img loading="lazy" src="'+p.image+'" alt="">':'')+'<div><b>'+p.name+'</b><small>'+p.category+' · '+(metric==='sales'?p.monthly_sales+' ventas':metric==='rating'?'★ '+p.monthly_rating:p.price==null?'Precio no disponible':'$('#category').onchange=render;$('#sort').onchange=render;$('#refresh').onclick=load;load();loadMonthly();
+    if(!list||!list.length)return '<div class="month-empty">No hay datos mensuales verificables publicados por las fuentes.</div>';
+    return list.map(p=>'<article class="month-card">'+(p.image?'<img loading="lazy" src="'+p.image+'" alt="">':'')+'<div><b>'+p.name+'</b><small>'+p.category+' · '+(metric==='sales'?p.monthly_sales+' ventas':metric==='rating'?'★ '+p.monthly_rating:p.price==null?'Precio no disponible':'$'+Number(p.price).toFixed(2))+'</small></div></article>').join('');
+   }
+   $('#monthBest').innerHTML=cards(d.top_selling,'sales');
+   $('#monthRated').innerHTML=cards(d.top_rated,'rating');
+   $('#monthProducts').innerHTML=cards(d.products,'price');
+  }
+  sel.onchange=showMonth;await showMonth();
+ }catch(e){
+  sel.innerHTML='<option>Sin histórico disponible</option>';
+  $('#monthBest').innerHTML=$('#monthRated').innerHTML=$('#monthProducts').innerHTML='<div class="month-empty">El histórico mensual aparecerá cuando se genere el primer archivo.</div>';
+ }
+}
+$('#search').oninput=render;
+$('#category').onchange=render;
+$('#sort').onchange=render;
+$('#refresh').onclick=load;
+load();
+loadMonthly();
 </script></body></html>+Number(p.price).toFixed(2))+'</small></div></article>').join('');
    }
    $('#monthBest').innerHTML=cards(d.top_selling,'sales');
