@@ -7,7 +7,7 @@ Panel web independiente para explorar productos del catálogo público de USFans
 - Orden por destacados, precio y nombre.
 - Precios de referencia en USD y enlace a la ficha original.
 - Diseño adaptable a móvil y escritorio, negro y rojo.
-- Actualización automática programada cada dos horas mediante GitHub Actions.
+- Actualización automática programada cada cinco minutos mediante GitHub Actions.
 
 ## Publicación
 En GitHub: **Settings → Pages → Build and deployment → Deploy from a branch**. Selecciona la rama `main` y la carpeta `/(root)`, y guarda. La web se publicará en:
