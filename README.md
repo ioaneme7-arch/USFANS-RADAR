@@ -5,18 +5,25 @@ Panel web independiente para explorar productos del catálogo público de USFans
 ## Funciones
 - Búsqueda por nombre y filtros por categoría.
 - Orden por destacados, precio y nombre.
-- Precios de referencia en USD y enlace a la ficha original.
-- Diseño adaptable a móvil y escritorio, negro y rojo.
+- Imágenes y enlaces a las fichas originales.
+- Histórico mensual con archivo del catálogo de cada mes.
+- Secciones de más vendidos y mejor valorados del mes, solo cuando la fuente publica métricas específicas de ese mes.
 - Actualización automática programada cada cinco minutos mediante GitHub Actions.
 
 ## Publicación
-En GitHub: **Settings → Pages → Build and deployment → Deploy from a branch**. Selecciona la rama `main` y la carpeta `/(root)`, y guarda. La web se publicará en:
+GitHub Pages sirve la web desde la rama `main` y la carpeta raíz:
 https://ioaneme7-arch.github.io/USFANS-RADAR/
 
-## Actualización del catálogo
-El flujo `.github/workflows/update-catalog.yml` ejecuta `scraper.py` cada dos horas (minuto 17 UTC) y guarda los cambios en `data/products.json`. También se puede ejecutar manualmente desde la pestaña Actions.
+## Actualización y archivo mensual
+El flujo `.github/workflows/update-catalog.yml` ejecuta `scraper.py` cada cinco minutos. Al comenzar un mes nuevo, ejecuta primero `archive_month.py` para archivar el catálogo del mes anterior en `data/monthly/YYYY-MM.json`; el índice de meses está en `data/monthly/index.json`.
 
-## Límites de los datos
-La fuente utilizada es el catálogo público de **USFans Fashion** (`https://usfansfashion.com/`), que es un directorio independiente. No se ha verificado una API oficial de USFans para ventas y valoraciones globales. El importador solo guarda ventas o puntuaciones si aparecen explícitamente en la página; nunca las inventa. El HTML de origen puede cambiar y requerir ajustes, por lo que la ejecución automática debe revisarse en Actions.
+## Limitaciones importantes de los rankings
+La fuente utilizada es el catálogo público de **USFans Fashion** (`https://usfansfashion.com/`). No se ha verificado una API oficial que publique ventas o valoraciones desglosadas por mes. Por tanto:
+- El histórico conserva una captura mensual de los productos visibles.
+- Los rankings mensuales solo se rellenan si la fuente muestra expresamente ventas o valoraciones de ese mes.
+- No se utilizan ventas acumuladas ni valoraciones globales como si fueran datos mensuales.
+- El archivo de noviembre de 2026 es una captura inicial del catálogo del 30/11/2026; no permite reconstruir las ventas ni las valoraciones de todo noviembre.
 
-USFANS RADAR no está afiliado a USFans.
+GitHub Actions puede retrasar ejecuciones programadas y la estructura de la web de origen puede cambiar. Conviene revisar la pestaña **Actions** para comprobar que las actualizaciones terminan correctamente.
+
+USFANS RADAR es un proyecto independiente y no está afiliado a USFans.
