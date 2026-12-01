@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-11-30T13:35:00+01:00",
-  "source": "https://usfansfashion.com/",
+  "updated_at": "2026-12-01T03:59:25.151143+00:00",
+  "source": "Multi-source public USFans spreadsheet/catalog aggregator",
+  "sources": [
+    {
+      "name": "USFans Fashion Spreadsheet",
+      "url": "https://usfansfashion.com/spreadsheet",
+      "status": "error",
+      "error": "nothing to repeat at position 32"
+    },
+    {
+      "name": "USFans Sheetz",
+      "url": "https://usfanssheetz.com/es/products",
+      "status": "error",
+      "error": "nothing to repeat at position 32"
+    },
+    {
+      "name": "USFans Spreadsheet public sample dataset",
+      "url": "https://usfansspreadsheet.net/data/finds-dataset.json",
+      "items_found": 10,
+      "last_verified": "2026-11-20",
+      "status": "ok"
+    },
+    {
+      "name": "USFans Fashion Best Selling",
+      "url": "https://usfansfashion.com/",
+      "status": "error",
+      "error": "nothing to repeat at position 32"
+    }
+  ],
   "products": [
     {
       "id": "uff7708274990",
@@ -144,7 +171,217 @@
       "is_bestseller": true,
       "sales": null,
       "rating": null
+    },
+    {
+      "id": "wd_7854801519",
+      "name": "Audemars Piguet Rose Gold Automatic Watch",
+      "category": "Relojes",
+      "price": 97.44,
+      "currency": "USD",
+      "image": "https://w2clinks.com/wd-img/si.geilicdn.com/pcitem1814013252-202300000199ca0109e90a20e672_1080_1080.jpg",
+      "url": "https://w2clinks.com/yupoo-jewelry/wd_7854801519.html",
+      "source": "USFans Spreadsheet public sample dataset",
+      "is_bestseller": false,
+      "sales": null,
+      "rating": null,
+      "price_cny": 701.0,
+      "qc_photo": true,
+      "last_verified": "2026-11-20",
+      "monthly_sales": null,
+      "monthly_rating": null,
+      "sources": [
+        "USFans Spreadsheet public sample dataset"
+      ]
+    },
+    {
+      "id": "wd_7855084441",
+      "name": "Nike Red and White Checkered Croatia Jersey",
+      "category": "Equipaciones",
+      "price": 16.12,
+      "currency": "USD",
+      "image": "https://w2clinks.com/wd-img/si.geilicdn.com/pcitem1957688274-5e8b0000019f12256c020a8132bd_1600_2133.jpg",
+      "url": "https://w2clinks.com/yupoo-jersey/wd_7855084441.html",
+      "source": "USFans Spreadsheet public sample dataset",
+      "is_bestseller": false,
+      "sales": null,
+      "rating": null,
+      "price_cny": 116.0,
+      "qc_photo": true,
+      "last_verified": "2026-11-20",
+      "monthly_sales": null,
+      "monthly_rating": null,
+      "sources": [
+        "USFans Spreadsheet public sample dataset"
+      ]
+    },
+    {
+      "id": "wd_7855094313",
+      "name": "Gold and Black Gradient Pilot Sunglasses with Case",
+      "category": "Accesorios",
+      "price": 15.01,
+      "currency": "USD",
+      "image": "https://w2clinks.com/wd-img/si.geilicdn.com/pcitem901940024420-0f9e00000197ab481ab40a21146b_800_800.jpg",
+      "url": "https://w2clinks.com/yupoo-electronics/wd_7855094313.html",
+      "source": "USFans Spreadsheet public sample dataset",
+      "is_bestseller": false,
+      "sales": null,
+      "rating": null,
+      "price_cny": 108.0,
+      "qc_photo": true,
+      "last_verified": "2026-11-20",
+      "monthly_sales": null,
+      "monthly_rating": null,
+      "sources": [
+        "USFans Spreadsheet public sample dataset"
+      ]
+    },
+    {
+      "id": "wd_7858043442",
+      "name": "Brazil Blue Short Sleeve Soccer Jersey",
+      "category": "Equipaciones",
+      "price": 17.79,
+      "currency": "USD",
+      "image": "https://w2clinks.com/wd-img/si.geilicdn.com/pcitem901879904771-3c680000019b0bca41a00a23041a_1920_1920.jpg",
+      "url": "https://w2clinks.com/yupoo-jersey/wd_7858043442.html",
+      "source": "USFans Spreadsheet public sample dataset",
+      "is_bestseller": false,
+      "sales": null,
+      "rating": null,
+      "price_cny": 128.0,
+      "qc_photo": true,
+      "last_verified": "2026-11-20",
+      "monthly_sales": null,
+      "monthly_rating": null,
+      "sources": [
+        "USFans Spreadsheet public sample dataset"
+      ]
+    },
+    {
+      "id": "wd_7858086734",
+      "name": "Louis Vuitton Monogram Crossbody Bag Set",
+      "category": "Conjuntos",
+      "price": 25.02,
+      "currency": "USD",
+      "image": "https://w2clinks.com/wd-img/si.geilicdn.com/wdseller1286766626-6c9d0000019aedcba0f00a811411_1170_1170.jpg",
+      "url": "https://w2clinks.com/yupoo-bag/wd_7858086734.html",
+      "source": "USFans Spreadsheet public sample dataset",
+      "is_bestseller": false,
+      "sales": null,
+      "rating": null,
+      "price_cny": 180.0,
+      "qc_photo": true,
+      "last_verified": "2026-11-20",
+      "monthly_sales": null,
+      "monthly_rating": null,
+      "sources": [
+        "USFans Spreadsheet public sample dataset"
+      ]
+    },
+    {
+      "id": "wd_7854859133",
+      "name": "Stussy Blue Canvas Wallet",
+      "category": "Accesorios",
+      "price": 8.06,
+      "currency": "USD",
+      "image": "https://w2clinks.com/wd-img/si.geilicdn.com/open1839861941-252808396-43dd0000019545d04c2c0a8133b0_935_935.jpg",
+      "url": "https://w2clinks.com/yupoo-bag/wd_7854859133.html",
+      "source": "USFans Spreadsheet public sample dataset",
+      "is_bestseller": false,
+      "sales": null,
+      "rating": null,
+      "price_cny": 58.0,
+      "qc_photo": true,
+      "last_verified": "2026-11-20",
+      "monthly_sales": null,
+      "monthly_rating": null,
+      "sources": [
+        "USFans Spreadsheet public sample dataset"
+      ]
+    },
+    {
+      "id": "wd_7858116142",
+      "name": "Coach Blue Signature Jacquard Shoulder Bag",
+      "category": "Bolsos",
+      "price": 50.46,
+      "currency": "USD",
+      "image": "https://w2clinks.com/wd-img/si.geilicdn.com/pcitem2035150416-1a230000019c5811bae40a2103bd_1500_1500.jpg",
+      "url": "https://w2clinks.com/yupoo-bag/wd_7858116142.html",
+      "source": "USFans Spreadsheet public sample dataset",
+      "is_bestseller": false,
+      "sales": null,
+      "rating": null,
+      "price_cny": 363.0,
+      "qc_photo": true,
+      "last_verified": "2026-11-20",
+      "monthly_sales": null,
+      "monthly_rating": null,
+      "sources": [
+        "USFans Spreadsheet public sample dataset"
+      ]
+    },
+    {
+      "id": "wd_7858049450",
+      "name": "Chanel Black Quilted Mini Flap Bag",
+      "category": "Bolsos",
+      "price": 52.68,
+      "currency": "USD",
+      "image": "https://w2clinks.com/wd-img/si.geilicdn.com/pcitem2035150416-63f90000019c5834c0b10a231316_600_801.jpg",
+      "url": "https://w2clinks.com/yupoo-bag/wd_7858049450.html",
+      "source": "USFans Spreadsheet public sample dataset",
+      "is_bestseller": false,
+      "sales": null,
+      "rating": null,
+      "price_cny": 379.0,
+      "qc_photo": true,
+      "last_verified": "2026-11-20",
+      "monthly_sales": null,
+      "monthly_rating": null,
+      "sources": [
+        "USFans Spreadsheet public sample dataset"
+      ]
+    },
+    {
+      "id": "wd_7855066871",
+      "name": "Burberry Black Plaid Slide Sandals 2.0",
+      "category": "Zapatillas",
+      "price": 32.67,
+      "currency": "USD",
+      "image": "https://w2clinks.com/wd-img/si.geilicdn.com/wdseller161562884-11040000018f5326911a0a239846_1080_1080.jpg",
+      "url": "https://w2clinks.com/yupoo-slippers/wd_7855066871.html",
+      "source": "USFans Spreadsheet public sample dataset",
+      "is_bestseller": false,
+      "sales": null,
+      "rating": null,
+      "price_cny": 235.0,
+      "qc_photo": true,
+      "last_verified": "2026-11-20",
+      "monthly_sales": null,
+      "monthly_rating": null,
+      "sources": [
+        "USFans Spreadsheet public sample dataset"
+      ]
+    },
+    {
+      "id": "wd_7858029552",
+      "name": "Nike Black France Football Jersey",
+      "category": "Equipaciones",
+      "price": 13.62,
+      "currency": "USD",
+      "image": "https://w2clinks.com/wd-img/si.geilicdn.com/pcitem1957688274-21ad0000019ee97679580a23037f-unadjust_555_806.png",
+      "url": "https://w2clinks.com/yupoo-jersey/wd_7858029552.html",
+      "source": "USFans Spreadsheet public sample dataset",
+      "is_bestseller": false,
+      "sales": null,
+      "rating": null,
+      "price_cny": 98.0,
+      "qc_photo": true,
+      "last_verified": "2026-11-20",
+      "monthly_sales": null,
+      "monthly_rating": null,
+      "sources": [
+        "USFans Spreadsheet public sample dataset"
+      ]
     }
   ],
-  "notes": "Product images are linked from the corresponding public USFans Fashion product pages. Sales and ratings remain null unless explicitly published."
+  "notes": "Products are deduplicated by original URL. Independent catalogs are labelled by source. Monthly sales/ratings are only shown when a source explicitly publishes monthly metrics. The usfansspreadsheet.net JSON source is limited to its published sample_skus; no bulk extraction."
 }
